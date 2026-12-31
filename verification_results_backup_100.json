@@ -1,0 +1,3054 @@
+{
+  "metrics": {
+    "total": 98,
+    "skipped": 2,
+    "pass_rate": 0.0,
+    "precision": 0,
+    "vcar": 0.0,
+    "task_acc": 0.29591836734693877,
+    "token_stats": {
+      "prompt": 346992,
+      "completion": 599490,
+      "calls": 1184
+    }
+  },
+  "details": {
+    "55031181e9bde69634000014": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，HSCR总体应归类为多因素/复杂寡基因-多基因非孟德尔疾病，而部分综合征型HSCR可表现为孟德尔遗传。",
+      "gold_answer": [
+        "Coding sequence mutations in RET, GDNF, EDNRB, EDN3, and SOX10 are involved in the development of Hirschsprung disease. The majority of these genes was shown to be related to Mendelian syndromic forms of Hirschsprung's disease, whereas the non-Mendelian inheritance of sporadic non-syndromic Hirschsprung disease proved to be complex; involvement of multiple loci was demonstrated in a multiplicative model."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "55046d5ff8aee20f27000007": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，与 EGFR 相互作用的信号分子/配体主要包括 EGF、amphiregulin（AREG/",
+      "gold_answer": [
+        [
+          "epidermal growth factor"
+        ],
+        [
+          "betacellulin"
+        ],
+        [
+          "epiregulin"
+        ],
+        [
+          "heparin-binding epidermal growth factor"
+        ],
+        [
+          "transforming growth factor-α"
+        ],
+        [
+          "amphiregulin"
+        ],
+        [
+          "epigen"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54e25eaaae9738404b000017": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Papilin 是分泌蛋白。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "535d292a9a4572de6f000003": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，lncRNA并非全部必然剪接，但许多lncRNA确实可经类似经典途径剪接并具有剪接异构体，是否剪接因转录本和情境而异。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "55262a9787ecba3764000009": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，RANKL 可由多种细胞分泌，至少存在分泌型/可溶性 RANKL。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "51406e6223fec90375000009": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "结论：二甲双胍不干扰甲状腺素（LT4）的吸收；若观察到 TSH 变化，应考虑其他机制而非吸收受阻。",
+      "gold_answer": "no",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "553fa78b1d53b76422000007": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "其次，结合诊断、预后",
+      "gold_answer": [
+        [
+          "let-7a"
+        ],
+        [
+          "let-7b"
+        ],
+        [
+          "let-7i"
+        ],
+        [
+          "miR-21"
+        ],
+        [
+          "miR-26a"
+        ],
+        [
+          "miR-92"
+        ],
+        [
+          "miR-93"
+        ],
+        [
+          "miR-100"
+        ],
+        [
+          "miR-132"
+        ],
+        [
+          "miR-141"
+        ],
+        [
+          "miR-145"
+        ],
+        [
+          "miR-148a"
+        ],
+        [
+          "miR-152"
+        ],
+        [
+          "miR-182"
+        ],
+        [
+          "miR-200a"
+        ],
+        [
+          "miR-200b"
+        ],
+        [
+          "miR-200c"
+        ],
+        [
+          "miR-203"
+        ],
+        [
+          "miR-509-5p"
+        ],
+        [
+          "miR-510"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5149199dd24251bc05000040": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，现有片段明确支持用于重症肌无力的乙酰胆碱酯酶抑制剂主要是吡斯的明，新斯的明属于证据有限的探索性提及。",
+      "gold_answer": [
+        [
+          "neostigmine"
+        ],
+        [
+          "pyridostigmine"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52bf1db603868f1b06000011": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Denosumab（Prolia）已获得 FDA 批准。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5709e4b2cf1c32585100001c": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，编码人类 Dishevelled 蛋白的基因是 DVL1、DVL2 和 DVL3。",
+      "gold_answer": [
+        [
+          "DVL-1"
+        ],
+        [
+          "DVL-2"
+        ],
+        [
+          "DVL-3"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56bc751eac7ad10019000013": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "结论：Acrokeratosis paraneoplastica 的同义词是 Bazex syndrome（Bazex 综合征）。",
+      "gold_answer": [
+        "Bazex syndrome"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54d4e03a3706e89528000001": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Vaughan-Williams分类的抗心律失常药包括I类钠通道阻滞剂、II类β受体阻滞剂、III类钾通道阻滞剂和IV类钙通道阻滞剂；地高辛和佩hexiline等不完全归入该分类。",
+      "gold_answer": [
+        [
+          "Class I: sodium channel blockers"
+        ],
+        [
+          "ClassII: beta blockers"
+        ],
+        [
+          "Class III: potassium channel blockers"
+        ],
+        [
+          "Class IV: calcium channel blockers"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        },
+        {
+          "step": 6,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "55072c803b8a5dc045000001": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，问题所指的哺乳动物 Notch 受体不同“异构型”通常就是 NOTCH1–4 这四种受体亚型。",
+      "gold_answer": [
+        [
+          "Notch-1"
+        ],
+        [
+          "Notch-2"
+        ],
+        [
+          "Notch-3"
+        ],
+        [
+          "Notch-4"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "53061af558348c0f52000002": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，细胞衰老的主要特征是细胞周期停滞、异常基因表达伴促炎表型，并与端粒计时机制及增殖和形态改变等衰老标志相关。",
+      "gold_answer": [
+        [
+          "altered morphology"
+        ],
+        [
+          "arrested cell-cycle progression"
+        ],
+        [
+          "development of aberrant gene expression with proinflammatory behavior"
+        ],
+        [
+          "telomere shortening"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c1f01def6e394741000045": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，orteronel 被开发用于治疗前列腺癌，具体为转移性去势抵抗性前列腺癌。",
+      "gold_answer": [
+        "castration-resistant prostate cancer"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5313b049e3eabad021000013": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "结论是Trastuzumab对前列腺癌具有潜在研究或治疗价值，但现有证据尚不足且存在争议，目前不应视为标准治疗。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "53137541e3eabad021000010": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，Yamanaka factors 是 OCT4、SOX2、KLF4 和 c-MYC。",
+      "gold_answer": [
+        [
+          "OCT4",
+          "Oct3/4",
+          "Pou5f1"
+        ],
+        [
+          "SOX2"
+        ],
+        [
+          "MYC",
+          "c-MYC"
+        ],
+        [
+          "KLF4"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "515aa0abd24251bc050000a8": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "最后，C-HPP的总体目标是建立每条染色体的完整蛋白质目录，从而深化对健康与疾病中人类生物学的理解。",
+      "gold_answer": [
+        "The chromosome-centric human proteome project aims to systematically map all human proteins, chromosome by chromosome, in a gene-centric manner through dedicated efforts from national and international teams",
+        "The Chromosome-Centric Human Proteome Project (C-HPP) is an international effort for creating an annotated proteomic catalog for each chromosome. (PMID: 23312004) The chromosome-centric human proteome project aims to systematically map all human proteins, chromosome by chromosome, in a gene-centric manner through dedicated efforts from national and international teams. (PMID: 23308364) The Chromosome-centric Human Proteome Project (C-HPP) aims to systematically map the entire human proteome with the intent to enhance our understanding of human biology at the cellular level. (PMID: 23253012)"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56af9f130a360a5e45000015": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Pannexin1主要位于质膜/细胞表面，并在视网膜特定突触微区及中枢神经系统中有分布。",
+      "gold_answer": [
+        "plasma membrane"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5718bbb37de986d80d00000b": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，目前归因于POLG突变的线粒体病主要包括上述六类核心表型，以及相关的mtDNA多缺失性PEO、Alpers综合征、共济失调-神经病综合征和PEO样MNGIE表型。",
+      "gold_answer": [
+        [
+          "childhood Myocerebrohepatopathy Spectrum disorders (MCHS)"
+        ],
+        [
+          "Alpers syndrome"
+        ],
+        [
+          "Ataxia Neuropathy Spectrum (ANS) disorders"
+        ],
+        [
+          "Myoclonus Epilepsy Myopathy Sensory Ataxia (MEMSA)"
+        ],
+        [
+          "autosomal recessive Progressive External Ophthalmoplegia (arPEO)"
+        ],
+        [
+          "autosomal dominant Progressive External Ophthalmoplegia (adPEO)"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "532f062ad6d3ac6a34000027": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，伊伐布雷定作为标准治疗补充，对心肌梗死后左室收缩功能障碍且心率≥70次/分的心衰患者可改善临床结局，但需监测心率和耐受性。",
+      "gold_answer": [
+        "Ιvabradine decreases heart rate and reduces myocardial oxygen demand, increases diastolic perfusion time and improves energetics in ischemic myocardium. Ivabradine protects the myocardium during ischemia, improves left ventricular function in heart failure and reduces remodeling following myocardial infarction. It improves prognosis in patients with coronary artery disease, left ventricular dysfunction and heart rate ≥70 beats per minute, as well as in patients with heart failure and left ventricular dysfunction. The beneficial effects of ivabradine may be due to the reversal of electrophysiological cardiac remodelling in post-MI rats by reduction of functional overexpression of HCN channels. Furthermore, the improvement of cardiac function is related not only to the HR reduction per se but also to modifications in the extracellular matrix."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        },
+        {
+          "step": 6,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52bf1b0a03868f1b06000009": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Wilson病的遗传方式是常染色体隐性遗传。",
+      "gold_answer": [
+        "autosomal recessive"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "517395b98ed59a060a00001a": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，转录与剪接并非彼此独立，而是通过共转录偶联、延伸动力学、染色质状态和相互调节形成功能上紧密连接的网络。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52bf19c503868f1b06000001": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，FSHD的遗传方式为常染色体显性遗传。",
+      "gold_answer": [
+        "autosomal dominant"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54db1d580f63c58e6e000005": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，现有证据支持Alu低甲基化与乳腺癌特别是特定亚型和疾病进展存在关联，但其可能是乳腺癌进展过程中的晚期事件。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54f9d3eedd3fc62544000004": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，参与ryanodine receptor四元大分子复合物形成的蛋白质是RyR、triadin、junctin和calsequestrin；心脏中可对应RyR2、triadin 1、junctin和CASQ2。",
+      "gold_answer": [
+        [
+          "Ryanodine receptor",
+          "RyR"
+        ],
+        [
+          "Calsequestrin",
+          "CASQ",
+          "CSQ"
+        ],
+        [
+          "Triadin",
+          "TrD",
+          "TRN"
+        ],
+        [
+          "Junctin",
+          "JCN",
+          "JnC",
+          "JUN"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5505edac8e1671127b000005": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，HILIC 是一种基于亲水相互作用的液相色谱（HPLC）技术。",
+      "gold_answer": [
+        "Hydrophilic Interaction Chromatography"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5160193d298dcd4e51000039": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，TRH对心肌收缩力的总体效应是增强收缩力，表现为正性肌力作用并改善心脏泵血功能。",
+      "gold_answer": [
+        "TRH improves myocardial contractility"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "51593dc8d24251bc05000099": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Arthrobacter 属已有多个完整基因组序列可用，但蛋白质组分析若针对某一特定菌株仍需确认该菌株是否已有完整基因组。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56e2cec751531f7e33000015": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，溴结构域蛋白的结构折叠可概括为保守的全 α 螺旋左手上下型四螺旋束核心，环区变化和偶发小 β 片层构成其结构多样性。",
+      "gold_answer": [
+        "All-alpha-helical fold"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "532624ae600967d132000005": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，肾交感神经去神经术是难治性高血压中有前景且总体安全有效的降压策略，但仍需更高质量、长期随机对照研究确认其获益。",
+      "gold_answer": [
+        "Significant decreases and progressively higher reductions of systolic and diastolic blood pressure were observed after RSD. The complication rate was minimal.\nRenal sympathetic denervation also reduces heart rate, which is a surrogate marker of cardiovascular risk."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5518e7da622b194345000004": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，磷酸化转录因子 c-Jun 的 MAP 激酶是 c-Jun N-末端激酶（JNK）。",
+      "gold_answer": [
+        "c-Jun NH2-terminal kinase",
+        "JNK"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "530a5117970c65fa6b000007": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，“TAILS”是“Terminal Amine Isotopic Labeling of Substrates”的缩写，中文可译为“底物末端胺同位素标记”。",
+      "gold_answer": [
+        "TAILS: Terminal Amine Isotopic Labeling of Substrates"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56bf365eef6e39474100000e": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，AKT1 突变确实发生于脑膜瘤中，以复发性 E17K 突变为主，并具有特定的临床病理和分子亚型分布。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52bf202003868f1b06000018": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "摘要还提到其正在评估作为痛性糖尿病神经病变的单药治疗，并在动物模型中显示镇痛及多种中枢作用，但这些尚非主要获批适应证。",
+      "gold_answer": [
+        [
+          "epilepsy",
+          "refractory epilepsy",
+          "refractory partial-onset seizures"
+        ],
+        [
+          "analgesic"
+        ],
+        [
+          "CNS disorders"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "552fac4fbc4f83e828000006": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，参与Ewing肉瘤发生发展的关键融合蛋白是EWS-FLI1（EWSR1-FLI1）。",
+      "gold_answer": [
+        "EWS/FLI1"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56be0da3ef6e394741000007": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，HUS 的三联征为：微血管病性溶血性贫血、血小板减少和急性肾损伤（急性肾衰竭）。",
+      "gold_answer": [
+        [
+          "anaemia"
+        ],
+        [
+          "thrombocytopenia"
+        ],
+        [
+          "renal failure"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5158644cd24251bc0500008e": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，体力活动会影响肠道激素，但其方向和幅度具有条件依赖性，不能一概而论。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "515a7ffdd24251bc050000a5": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "在功能上，伤口愈合实验显示敲低 km23-1 可抑制人结肠癌细胞的迁移。",
+      "gold_answer": [
+        [
+          "inhibition of cell migration of human colon carcinoma cells (HCCCs) in wound-healing assays"
+        ],
+        [
+          "decreased RhoA activation"
+        ],
+        [
+          "inhibition of TGFβ-mediated activation of ERK and JNK"
+        ],
+        [
+          "phosphorylation of c-Jun"
+        ],
+        [
+          "transactivation of the c-Jun promoter"
+        ],
+        [
+          "decreased key TGFbeta responses"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54cf7051f693c3b16b000013": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，MR CLEAN 研究调查的是急性缺血性卒中的治疗。",
+      "gold_answer": [
+        "acute ischemic stroke"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56a92be0a17756b72f000009": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，斑马鱼母源到合子过渡期间激活合子基因表达的核心因子是母源Nanog、Pou5f1和SoxB1。",
+      "gold_answer": [
+        [
+          "Nanog"
+        ],
+        [
+          "Pou5f1"
+        ],
+        [
+          "SoxB1"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54f08d4a94afd61504000016": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，现有证据支持IBS在子宫内膜异位症女性中更常见，二者存在显著共病关联，但临床判读时仍需考虑症状重叠和诊断偏倚。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54f49995d0d681a040000002": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，EORTC QLQ-INFO25 评估的是癌症患者所获信息的感知水平、满意度及其在疾病、治疗和护理等方面的信息质量。",
+      "gold_answer": [
+        "The European Organisation for Research and Treatment of Cancer Quality of Life Group information questionnaire (EORTC QLQ-INFO 25) evaluates the level of information patients have received in different areas of their disease, treatment and care, and evaluates qualitative aspects together with satisfaction with information."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "531d2aa5267d7dd053000003": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，剧烈运动后运动员的 BNP 相关标志物总体上会增加，但 BNP 本身可能呈延迟升高模式。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56bf3a79ef6e39474100000f": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "雌二醇单药治疗的研究也显示脑膜瘤风险升高（SIR 1.29），使用至少3年者风险约为背景人群的1.40倍。",
+      "gold_answer": [
+        "The association between hormone replacement therapy and meningioma risk is controversial. Increased risk of meningioma was demonstrated in estrogen-only hormonal replacement therapy. However, other studies did not find an association between hormonal replacement therapy and meningioma risk."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54fefff26ad7dcbc1200000b": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，答案是肯定的：网页式自我管理策略可用于慢性疼痛，并具应用前景，但其长期疗效和最佳实施方式仍需更多高质量研究验证。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "571f34ac0fd6f91b68000005": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Weaver综合征与Sotos综合征相似且临床重叠明显，但它们是遗传和诊断上可区分的相关过生长综合征。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54e0d1491388e8454a000014": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Evolocumab 靶向的酶是 PCSK9（前蛋白转化酶枯草溶菌素9）。",
+      "gold_answer": [
+        "proprotein convertase subtilisin/kexin type 9"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "553a8d78f321868558000003": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，综合现有证据，超保守元件常被转录，尤其非外显子UCEs可形成T-UCRs/lncRNAs并发挥调控功能。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "51404dd723fec90375000002": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，DNA（胞嘧啶-5）-甲基转移酶的甲基供体是 S-腺苷甲硫氨酸（SAM，亦称 S-腺苷-L-甲硫氨酸/AdoMet）。",
+      "gold_answer": [
+        "S-adenosyl-L-methionine"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "552fa6f5bc4f83e828000002": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，周围神经上皮瘤与Ewing肉瘤密切相关，常被视为Ewing肉瘤/周围原始神经外胚层肿瘤谱系中的表型变异。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56d0451c3975bb303a00000e": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，sonidegib 抑制的是 Hedgehog（Hh）信号通路。",
+      "gold_answer": [
+        "Hedghog signalling pathway"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54ede8c594afd61504000009": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Fanconi贫血中受损的是S期细胞周期阻滞，而非G2/M期阻滞本身。",
+      "gold_answer": [
+        "In Fanconi anemia cells, the S-phase checkpoint is inefficient."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c3327c50c68dd41600000c": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "此外，(CTG)n、(CAG)n和(GAA)n等重复序列也可形成R",
+      "gold_answer": [
+        [
+          "G-rich elements"
+        ],
+        [
+          "CpG islands"
+        ],
+        [
+          "(CTG)n, (CAG)n, (CGG)n, (CCG)n and (GAA)n"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "551c23bc6b348bb82c00000b": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，与家族性孤立性垂体腺瘤相关的突变基因是AIP（芳香烃受体相互作用蛋白基因）。",
+      "gold_answer": [
+        "aryl hydrocarbon receptor interacting protein"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5314a7a4dae131f847000003": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "摘要还报道了新型移码突变c.363dupG（p.Gln",
+      "gold_answer": [
+        [
+          "L29Q"
+        ],
+        [
+          "A8V"
+        ],
+        [
+          "A31S"
+        ],
+        [
+          "E134D"
+        ],
+        [
+          "c.363dupG"
+        ],
+        [
+          "A23Q"
+        ],
+        [
+          "D145E"
+        ],
+        [
+          "C84Y"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "535d78137d100faa09000005": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，针灸戒烟总体证据存在异质性且疗效仍有争议，某些耳穴/耳电针或联合方案可能有益，但尚不能确认其稳定优于假针灸，需高质量试验和个体化应用。",
+      "gold_answer": [
+        "Ear acupressure (EAP) and ear acupuncture have been used for smoking cessation, and some positive results have been reported.\nAuricular (ear) acupressure has been purported to be beneficial in achieving smoking cessation in some studies, while in others has been deemed insignificant.\nThe combined acupuncture-education group showing the greatest effect from treatment."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c6dd275795f9a73e000008": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，组成型异染色质的特征性翻译后组蛋白修饰主要是H3K9me3和H4K20me3，并可结合情境包括H3K9me2及H3S10磷酸化。",
+      "gold_answer": [
+        [
+          "H3S10p"
+        ],
+        [
+          "H3K36me3"
+        ],
+        [
+          "H4K20me3"
+        ],
+        [
+          "H3K9me3"
+        ],
+        [
+          "H3K79me3"
+        ],
+        [
+          "H3K9me2"
+        ],
+        [
+          "H3K27me1"
+        ],
+        [
+          "H3K27me2"
+        ],
+        [
+          "H3K27me3"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c1f02cef6e39474100004c": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，GV1001 疫苗靶向的酶是人端粒酶逆转录酶（hTERT），即端粒酶的催化亚基。",
+      "gold_answer": [
+        "human telomerase reverse transcriptase"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "550af222c2af5d5b7000000b": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，介导 IκB 泛素化并促使其蛋白酶体降解的 E3 泛素连接酶是 SCF(β-TrCP)。",
+      "gold_answer": [
+        "SCF(β-TrCP)",
+        "SCF beta-transducin repeat-containing protein (beta-TrCP)",
+        "beta-Trcp"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5318a955b166e2b806000020": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，证据一致表明c-Met参与Akt通路的激活。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "531a3fe3b166e2b806000038": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，妊娠应被视为H1N1感染严重并发症和不良结局的额外高风险因素，尤其需要在中晚期加强预防、监测和早期抗病毒治疗。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "51757bbb8ed59a060a00002e": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，总体而言lncRNA的序列保守性不如蛋白编码基因，但部分调控区域或特定亚类仍可表现出较强保守性。",
+      "gold_answer": "no",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c1f03bef6e394741000053": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，与脑-肺-甲状腺综合征相关的突变基因是 NKX2.1（亦称 TITF1/TTF1）。",
+      "gold_answer": [
+        "thyroid transcription factor 1"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52d946c798d023950500000a": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，clathrin（网格蛋白）是一种参与囊泡包被和细胞内运输的蛋白质，主要介导网格蛋白包被囊泡形成、内吞及高尔基体运输，并参与特化细胞结构。",
+      "gold_answer": [
+        "Clathrin helps build small vesicles in order to safely transport molecules within and between cells."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5322d9339b2d7acc7e000011": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，PRKAR1A 敲低的主要结果是抑制肿瘤细胞生长并诱导凋亡、下调多条致癌信号通路，同时在卵母细胞中破坏 PKA 调控和减数分裂纺锤体功能。",
+      "gold_answer": [
+        "Suppression of protein kinase A regulatory subunit 1 alpha (PRKAR1A) has been proven to inhibit cholangiocarcinoma (CCA) cell growth and enhance apoptosis. Also, Knockdown of the cAMP-dependent protein kinase (PKA) Type Ialpha regulatory subunit in mouse oocytes disrupts meiotic arrest and results in meiotic spindle defects."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        },
+        {
+          "step": 6,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "535d75ab7d100faa09000004": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，TENS 在合适靶向和参数下可能有效，但不能概括为对所有疼痛普遍有效。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56d1d14567f0cb3d66000003": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，答案是肯定的：存在RFECS和ChromaGenSVM等从染色质状态识别增强子的算法。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "532498959b2d7acc7e000017": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Imetelstat 所靶向的酶是端粒酶（telomerase），更具体地说是抑制其端粒酶逆转录酶活性。",
+      "gold_answer": [
+        "Human Telomerase"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c1f005ef6e39474100003a": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Dupilumab 所抑制的白细胞介素是 IL-4 和 IL-13。",
+      "gold_answer": [
+        [
+          "interleukin-4"
+        ],
+        [
+          "interleukin-13"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "513ce3c8bee46bd34c000008": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "此外NELL1、RUNX2、SOX6",
+      "gold_answer": [
+        [
+          "FGFR3"
+        ],
+        [
+          "FGFR2"
+        ],
+        [
+          "FGFR1"
+        ],
+        [
+          "MSX2"
+        ],
+        [
+          "NELL1"
+        ],
+        [
+          "RUNX2"
+        ],
+        [
+          "RECQL4"
+        ],
+        [
+          "TWIST"
+        ],
+        [
+          "SOX6"
+        ],
+        [
+          "GNAS"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "553f78c7ab98a37113000008": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，现有证据支持转录的超保守区域参与癌症发生发展，并可能作为肿瘤生物标志物和未来治疗干预的重要非编码 RNA 靶点。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56d06e043975bb303a000011": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "最后，结论是palbociclib可用于晚期激素受体阳性、HER2阴性乳腺癌患者，尤其是与来曲唑联合作为一线治疗。",
+      "gold_answer": [
+        "hormone receptor-positive, human epidermal growth factor receptor 2-negative"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56d8b27651531f7e33000003": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "结论：是，Pendred综合征患者典型地表现为先天性耳聋，常为先天性感音神经性耳聋。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "571e1e11bb137a4b0c000004": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，SGLT2抑制剂的主要副作用包括尿路感染、生殖器感染（尤其女性）和血压下降。",
+      "gold_answer": [
+        [
+          "urinary tract infections"
+        ],
+        [
+          "genital infections"
+        ],
+        [
+          "low blood pressure"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "552fa32fbc4f83e828000001": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，CD56有助于识别预后极佳或易复发的Ewing sarcoma患者，可作为预后分层的有用标志物，但仍应结合临床和其他指标综合判断。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5509f433c2af5d5b70000008": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，FASP 主要用于蛋白质组学中的过滤辅助样品制备与酶解，尤其适用于含 SDS 的裂解液样品。",
+      "gold_answer": [
+        "proteomic sample preparation"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "553fa2201d53b76422000005": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，ERK1/2 在颅缝早闭中的作用主要是作为 ERF 上游信号调节成骨过程，其信号异常可通过影响 ERF 剂量效应促进颅缝过早融合。",
+      "gold_answer": [
+        "Reduced dosage of ERF, which encodes an inhibitory ETS transcription factor directly bound by ERK1/2 causes complex craniosynostosis (premature fusion of the cranial sutures) in humans and mice. Features of this newly recognized clinical disorder include multiple-suture synostosis, craniofacial dysmorphism, Chiari malformation and language delay."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52fa73c62059c6d71c000058": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，存在用于慢性肾脏病的尿液生物标志物候选，但目前更多是 promising 的研究工具而非完全确立的常规诊断指标。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "533f9df0c45e133714000016": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，在背痛患者中，加速度计测量的是多维度的客观身体活动、姿势行为和活动模式，而不仅是单一的活动量。",
+      "gold_answer": [
+        [
+          "Physical activity",
+          "PA",
+          "PAL"
+        ],
+        [
+          "Constant Strain Postures",
+          "CSP",
+          "constant postures"
+        ],
+        [
+          "Standing time",
+          "ST"
+        ],
+        [
+          "Lying time",
+          "LT"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c1f038ef6e394741000051": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "然后，归纳眼部和神经发育表现，包括畏光、角膜炎",
+      "gold_answer": [
+        [
+          "follicular ichthyosis"
+        ],
+        [
+          "atrichia"
+        ],
+        [
+          "photophobia"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "531a34d5b166e2b806000036": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，CYP2C19是氯吡格雷有效发挥作用所必需的关键基因。",
+      "gold_answer": [
+        "cytochrome P450, CYPC19"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c1f029ef6e39474100004a": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，丙戊酸作为放疗和替莫唑胺的辅助治疗可能改善部分胶质母细胞瘤患者的生存，但目前应视为有前景的辅助策略而非已确证的常规疗法，仍需随机对照试验验证。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56cdf40d5795f9a73e00003d": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，被视为溶酶体基因主调控因子的转录因子是TFEB。",
+      "gold_answer": [
+        "Transcription factor EB (TFEB)"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "571529efcb4ef8864c000001": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "其中万古霉素结合细胞壁中间体，雷莫拉宁抑制肽聚糖生物合成",
+      "gold_answer": [
+        [
+          "colchicine"
+        ],
+        [
+          "fosfomycin"
+        ],
+        [
+          "bacitracin"
+        ],
+        [
+          "vancomycin"
+        ],
+        [
+          "D-cycloserine",
+          "seromycin"
+        ],
+        [
+          "ampicillin"
+        ],
+        [
+          "cinnamycin"
+        ],
+        [
+          "ramoplanin"
+        ],
+        [
+          "muraymycin"
+        ],
+        [
+          "mersacidin"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52b2ec744003448f55000001": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，基于该参考片段，不能认为 Levoxyl 会导致失眠；若用药后出现失眠，应结合甲状腺激素是否过量等临床因素另行评估。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "530e42e65937551c09000007": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，疲劳在胶质母细胞瘤治疗患者中患病率高且可随治疗加重，属于普遍且具有临床意义的不良反应。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "53358cd2d6d3ac6a3400004e": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Tay综合征的两个常见特征是先天性鱼鳞病和异常脆发（毛发硫营养不良）。",
+      "gold_answer": [
+        [
+          "ichthyosis"
+        ],
+        [
+          "trichothiodystrophy"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52b2d405f828ad283c000009": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，RA并非由单一细胞驱动，而是由CD4记忆T/Treg、滑膜成纤维细胞、巨噬细胞、DC/pDC、B细胞和中性粒细胞等组成的异质性细胞网络共同驱动。",
+      "gold_answer": [
+        [
+          "Macrophages"
+        ],
+        [
+          "T-cells"
+        ],
+        [
+          "Fibroblast-like synoviocytes (FLS)"
+        ],
+        [
+          "Dendritic cells"
+        ],
+        [
+          "synovial fibroblasts"
+        ]
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "550324d7e9bde6963400002f": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "进一步，较高神经质者在存在AD神经病理时更少保持无症状（OR=2.0，95%CI 1.2–3.5），但控制",
+      "gold_answer": [
+        "High neuroticism is associated with increased risk to develop Alzheimer's disease. Greater neuroticism is also associated more advanced Alzheimer's disease neuropathology and younger age of dementia onset. Neuroticism's association with late-life dementia mainly reflects vulnerability to stress and anxiety. Neuroticism moderates the relationship between APOE-4 genotype and cognitive outcomes in elderly. Neuroticism also predicts Mild Cognitive Impairment, Aging-Associated Cognitive Decline and cognitive decline among elderly. Alzheimer's disease patients have greater neuroticism relative to controls."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "52f125332059c6d71c000007": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，Everolimus的作用机制是抑制mTORC1介导的信号传导，发挥免疫抑制和抗肿瘤作用。",
+      "gold_answer": [
+        "Everolimus is a drug that binds to mTORC1 and inhibits activation of the mTOR signalling pathway. It is used in targeted cancer therapy protocols or after transplantation for maintenance immunosuppression, against allograft rejection."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5158a5b8d24251bc05000097": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，影响剪接的调控变异",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "553653a5bc4f83e828000007": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，检测 EWS/FLI1 融合转录本使用的主要技术是 RT-PCR，必要时可采用嵌套 RT-PCR。",
+      "gold_answer": [
+        "Reverse transcription - polymerase chain reaction (RT-PCR)"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "5344310baeec6fbd0700000c": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，CTCF蛋白可与cohesin发生共定位，但这种共定位广泛存在且具有位点、组织和情境依赖性，并非所有cohesin位点均结合CTCF。",
+      "gold_answer": "yes",
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "56c868a95795f9a73e000017": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，BiFC在果蝇胚胎中的主要应用是在活体、生理相关发育条件下可视化、验证、动态监测和筛选蛋白质相互作用，尤其适用于转录因子伙伴关系研究。",
+      "gold_answer": [
+        "The study of protein-protein interactions in a physiologically relevant developing context."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "54dcb29dc0bb8dce23000004": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，被称为肥厚型心肌病（HCM）的心脏病理状况是一种遗传性心肌病，以左心室肥厚、肌节功能障碍相关心肌重构和临床异质性为特征。",
+      "gold_answer": [
+        "Hypertrophic cardiomyopathy (HCM) has been recently recognized as the most common inherited cardiovascular disorder, affecting 1 in 500 adults worldwide. HCM is characterized by myocyte hypertrophy resulting in thickening of the ventricular wall, myocyte disarray, interstitial and/or replacement fibrosis, decreased ventricular cavity volume and diastolic dysfunction. HCM is also the most common cause of sudden death in the young particularly among athletes. A large proportion of patients diagnosed with HCM have mutations in sarcomeric proteins. HCM is the most prevalent genetic disorder affecting the heart and is typically inherited in an autosomal dominant pattern. Adults with cardiomyopathy suffer SCD or adverse events such as stroke and heart failure from HCM."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "516e5f41298dcd4e5100007f": {
+      "verified": false,
+      "correct": false,
+      "predicted_answer": "因此，RTS的遗传基础主要是CREBBP功能丧失或单倍剂量不足相关突变及染色体异常，并可由EP300突变引起，具有遗传异质性。",
+      "gold_answer": [
+        "Mutations or/and deletions in the genes of the cAMP-response element binding protein-BP (CREBBP) (50-60% of the cases) and of the homologous gene E1A-binding protein (EP300) at 22q13 (5%)."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    },
+    "511a51331159fa8212000009": {
+      "verified": false,
+      "correct": true,
+      "predicted_answer": "因此，病毒KP4蛋白的功能是作为病毒编码的真菌杀手毒素，通过阻断钙通道和钙信号发挥抗真菌及抑制植物根生长作用。",
+      "gold_answer": [
+        "The virally encoded fungal toxin KP4  specifically blocks L-type voltage-gated calcium channels."
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "status": "untranslatable"
+        },
+        {
+          "step": 2,
+          "status": "untranslatable"
+        },
+        {
+          "step": 3,
+          "status": "untranslatable"
+        },
+        {
+          "step": 4,
+          "status": "untranslatable"
+        },
+        {
+          "step": 5,
+          "status": "untranslatable"
+        }
+      ]
+    }
+  }
+}
